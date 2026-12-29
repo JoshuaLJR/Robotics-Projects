@@ -24,3 +24,6 @@ https://github.com/user-attachments/assets/f4436c8f-98ad-4796-b056-31168af656bd
 
 ## What I learned
 I kept troubleshooting it until I realized I accidentally switched around the TX/RX wiring between the ESP32 and Uno. It was also my first time soldering together the wires on the RC car. 
+
+## Future additions
+I'm planning to try and add obstacle detection to the RC Car, and hopefully make the control of the car remote as well. 

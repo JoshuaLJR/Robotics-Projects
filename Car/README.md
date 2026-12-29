@@ -1,0 +1,25 @@
+# ESP-32 Controlled RC Car 
+My main beginner electronics project: A toy car rewired to take keyboard commands. 
+
+## How it works
+ESP32 -> Arduino UNO replacement -> L293D motor driver -> Car
+
+The ESP32 sends single letter commands over serial, then the Uno turns them into motor driver signals. I made the motors move with the Uno first before using the ESP32 to send commands. 
+
+## Commands
+Key | Action 
+'w' | Forward
+'s' | Backward
+'f' | Stop
+'a' | Left
+'d' | Right
+'g' | Straight
+
+## Parts
+ESP32, Hosyond R3, L293D, drive motor, steering motor
+
+## Demo link 
+
+
+## What I learned
+I kept troubleshooting it until I realized I accidentally switched around the TX/RX wiring between the ESP32 and Uno. It was also my first time soldering together the wires on the RC car. 

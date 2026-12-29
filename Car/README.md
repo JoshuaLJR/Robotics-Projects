@@ -4,7 +4,7 @@ My main beginner electronics project: A toy car rewired to take keyboard command
 ## How it works
 ESP32 -> Arduino UNO replacement -> L293D motor driver -> Car
 
-The ESP32 sends single letter commands over serial, then the Uno turns them into motor driver signals. I made the motors move with the Uno first before using the ESP32 to send commands. 
+The ESP32 sends single letter commands over serial, then the Uno turns them into motor driver signals. I made the motors move with the Uno first before using the ESP32 to send commands. The Notes file of the project shows the wiring diagram on Word (I don't know how to use CAD yet).
 
 ## Commands
 ## Commands

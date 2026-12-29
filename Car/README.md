@@ -20,7 +20,7 @@ The ESP32 sends single letter commands over serial, then the Uno turns them into
 ESP32, Hosyond R3, L293D, drive motor, steering motor
 
 ## Demo link 
-[Car/Vid 20260912 222702.mp4](https://github.com/JoshuaLJR/Robotics-Projects-and-Practice/blob/main/Car/Vid%2020260912%20222702.mp4)
+[[Car/Vid 20260912 222702.mp4](https://github.com/JoshuaLJR/Robotics-Projects-and-Practice/blob/main/Car/Vid%2020260912%20222702.mp4)](https://github.com/JoshuaLJR/Robotics-Projects-and-Practice/blob/main/Car/RC%20Car.mp4)
 
 ## What I learned
 I kept troubleshooting it until I realized I accidentally switched around the TX/RX wiring between the ESP32 and Uno. It was also my first time soldering together the wires on the RC car. 
